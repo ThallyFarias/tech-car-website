@@ -1,0 +1,211 @@
+{
+  "design": {
+    "meta": {
+      "name": "AutoPrestige Dark UI",
+      "version": "1.0.0",
+      "description": "A premium, dark-themed automotive visual design system inferred from reference imagery, characterized by high contrast, geometric typography, and technical aesthetics.",
+      "date_generated": "2025-12-25"
+    },
+    "visual_language": {
+      "design_intent": "Evoke luxury, performance, and precision engineering. The interface uses a deep dark mode to make vehicle imagery pop, with bright electric blue accents suggesting modern technology.",
+      "theme": "Dark Mode",
+      "mood": [
+        "Premium",
+        "Sleek",
+        "Industrial",
+        "High-Performance"
+      ]
+    },
+    "colors": {
+      "primary": {
+        "blue_electric": "#0066FF",
+        "blue_hover": "#0052CC",
+        "active_indicator": "#0066FF"
+      },
+      "secondary": {
+        "red_accent": "#D32F2F",
+        "orange_warm": "#F57C00"
+      },
+      "neutrals": {
+        "background_page": "#050505",
+        "background_section": "#0A0A0A",
+        "background_card": "#121212",
+        "background_input": "#000000",
+        "text_primary": "#FFFFFF",
+        "text_secondary": "#A3A3A3",
+        "text_tertiary": "#666666",
+        "border_subtle": "#262626",
+        "border_input": "#333333"
+      }
+    },
+    "typography": {
+      "font_families": {
+        "heading": {
+          "name": "Barlow Condensed",
+          "fallback": "sans-serif",
+          "weights": [
+            600,
+            700
+          ],
+          "transform": "uppercase",
+          "usage": "Headings, buttons, navigation links, stats numbers"
+        },
+        "body": {
+          "name": "Inter",
+          "fallback": "sans-serif",
+          "weights": [
+            400,
+            500
+          ],
+          "usage": "Paragraphs, input text, utility labels"
+        }
+      },
+      "scale": {
+        "hero_title": {
+          "size": "56px",
+          "line_height": "1.1",
+          "letter_spacing": "0.02em",
+          "weight": 700
+        },
+        "section_title": {
+          "size": "42px",
+          "line_height": "1.2",
+          "letter_spacing": "0.02em",
+          "weight": 600
+        },
+        "card_title": {
+          "size": "24px",
+          "line_height": "1.3",
+          "letter_spacing": "0.01em",
+          "weight": 600
+        },
+        "body_large": {
+          "size": "18px",
+          "line_height": "1.6"
+        },
+        "body_default": {
+          "size": "15px",
+          "line_height": "1.5"
+        },
+        "small_ui": {
+          "size": "13px",
+          "line_height": "1.4",
+          "transform": "uppercase",
+          "letter_spacing": "0.1em"
+        }
+      }
+    },
+    "layout": {
+      "grid_system": {
+        "container_max_width": "1280px",
+        "columns": 12,
+        "gutter_desktop": "24px",
+        "gutter_mobile": "16px",
+        "type": "Fixed container with fluid interior"
+      },
+      "spacing": {
+        "unit": 4,
+        "scale": {
+          "xs": "4px",
+          "sm": "8px",
+          "md": "16px",
+          "lg": "24px",
+          "xl": "32px",
+          "xxl": "64px",
+          "section_py": "96px"
+        }
+      },
+      "structure": {
+        "header_height": "80px",
+        "card_gap": "24px",
+        "section_separation": "Solid color breaks or subtle gradient overlays"
+      }
+    },
+    "spacing_and_shape": {
+      "corner_radius": {
+        "none": "0px",
+        "sm": "2px",
+        "md": "4px",
+        "lg": "8px"
+      },
+      "stroke_width": {
+        "input": "1px",
+        "divider": "1px",
+        "focus_ring": "2px"
+      }
+    },
+    "imagery": {
+      "treatment": "Images should have high contrast, deep blacks, and cool tones. Car photography should be studio-lit or in moody, dark environments.",
+      "overlays": "Use linear-gradient(to top, rgba(0,0,0,0.8), transparent) on image cards to ensure text readability.",
+      "icons": "Minimalist geometric icons, thin stroke (1.5px) or dual-tone (white/grey). Active icons in primary blue."
+    },
+    "components": {
+      "buttons": {
+        "primary": {
+          "background": "#0066FF",
+          "text_color": "#FFFFFF",
+          "font_family": "Barlow Condensed",
+          "text_transform": "uppercase",
+          "padding": "14px 36px",
+          "border_radius": "2px"
+        },
+        "secondary_outline": {
+          "background": "transparent",
+          "text_color": "#FFFFFF",
+          "border": "1px solid rgba(255,255,255,0.3)",
+          "padding": "14px 36px",
+          "hover_border": "#FFFFFF"
+        }
+      },
+      "cards": {
+        "product_card": {
+          "background": "#121212",
+          "border_radius": "0px",
+          "elevation": "none",
+          "content_padding": "20px",
+          "features": "Image top (aspect 16:9), Info bottom, Features row with icons"
+        },
+        "testimonial_card": {
+          "background": "#1A1A1A",
+          "padding": "32px",
+          "border_radius": "2px",
+          "alignment": "left"
+        }
+      },
+      "navigation": {
+        "links": {
+          "text_transform": "uppercase",
+          "font_size": "14px",
+          "letter_spacing": "0.1em",
+          "hover_color": "#0066FF"
+        }
+      },
+      "forms": {
+        "input": {
+          "background": "transparent",
+          "border": "1px solid #333333",
+          "text_color": "#FFFFFF",
+          "padding": "16px",
+          "border_radius": "2px",
+          "placeholder_color": "#666666"
+        }
+      }
+    },
+    "motion": {
+      "hover_states": "Quick transition (0.2s ease-out) on brightness or transform-y (-2px).",
+      "carousel": "Smooth slide transitions with ease-in-out curve.",
+      "scroll": "Fade-in up for sections as they enter viewport."
+    },
+    "implementation_notes": {
+      "z_index": {
+        "header": 100,
+        "modal": 1000,
+        "tooltips": 1100
+      },
+      "accessibility": {
+        "contrast": "Ensure white text on blue buttons meets AA standards. Use light grey for secondary text on black backgrounds.",
+        "focus_states": "Visible blue outline on focusable elements."
+      }
+    }
+  }
+}
